@@ -1,5 +1,3 @@
-# 📦 Khóa học: Đóng gói Component Vue 3 thành Thư viện và Xuất bản lên Npm
-
 ## 🎯 Mục tiêu khóa học
 
 Sau khi hoàn thành khóa học, bạn sẽ:
