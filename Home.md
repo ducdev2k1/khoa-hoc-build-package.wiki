@@ -9,7 +9,7 @@ Sau khi hoàn thành khóa học, bạn sẽ:
 
 ## 📚 Nội dung khóa học
 
-### [Bài 01: Giới thiệu và Tổng quan](./lessons/01-gioi-thieu.md)
+### [Bài 01: Giới thiệu và Tổng quan](/wiki/Gi%E1%BB%9Bi-thi%E1%BB%87u-v%C3%A0-T%E1%BB%95ng-quan)
 
 - Tổng quan về Vue 3 và Composition API
 - Lợi ích của việc tạo thư viện component
