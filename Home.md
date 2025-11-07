@@ -1,3 +1,5 @@
+# 📦 Khóa học: Đóng gói Component Vue 3 thành Thư viện và Xuất bản lên Npm
+
 ## 🎯 Mục tiêu khóa học
 
 Sau khi hoàn thành khóa học, bạn sẽ:
@@ -9,7 +11,7 @@ Sau khi hoàn thành khóa học, bạn sẽ:
 
 ## 📚 Nội dung khóa học
 
-### [Bài 01: Giới thiệu và Tổng quan](https://github.com/ducdev2k1/khoa-hoc-build-package/wiki/overview)
+### [Bài 01: Giới thiệu và Tổng quan](./lessons/01-gioi-thieu.md)
 
 - Tổng quan về Vue 3 và Composition API
 - Lợi ích của việc tạo thư viện component
